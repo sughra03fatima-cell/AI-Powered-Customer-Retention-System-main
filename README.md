@@ -283,11 +283,11 @@ AI_powered_churn_prediction_system/
 
 ## 👩‍💻 Developed By
 
-### Mohammad Amir Suhail
+### sughra fatima 
 
 **Data Scientist & ML Engineer**
 
-📧 amirsuhailengg01@gmail.com
+📧 sughra03fatima@gmail.com
 
 🏢 ViharaTech Private Limited
 
